@@ -27,6 +27,6 @@ int main(void)
         }
         
     }
-    printf("collision=%d used=%d",collision,count);
+    printf("collisions=%d used=%d",collision,count);
     return 0;
 }
